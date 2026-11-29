@@ -6784,6 +6784,12 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Ibabao-Bana HubSOC 9 Parking,Ibabao-Bana Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
 1,Dona Felicidad HubSOC 6,Dona Felicidad Hub,SOC 6,GMA,NOL,GMA NOL,,23,3,3,3,6,12,4,,23,2,2,2,2,3,2,,5,5,5,8,15,6
 1,SOC 6OP Norzagaray Bulacan Hub,SOC 6,OP Norzagaray Bulacan Hub,GMA,NOL,GMA NOL,,25,3,3,4,6,13,5,,25,2,2,2,2,3,2,,5,5,6,8,16,7
+1,SP Concepcion HubSOC 11,SP Concepcion Hub,SOC 11,GMA,SOL,GMA SOL,,40,5,5,6,10,20,7,,40,2,2,2,2,3,2,,7,7,8,12,23,9
+1,SOC 11Imus Hub,SOC 11,Imus Hub,GMA,SOL,GMA SOL,,36,5,5,5,9,18,7,,36,2,2,2,2,3,2,,7,7,7,11,21,9
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
