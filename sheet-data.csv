@@ -6775,7 +6775,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Darangan HubBinangonan Hub,Darangan Hub,Binangonan Hub,GMA,NCR,MM/GMA,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
 1,San Antonio-Zambales HubCastillejos Hub,San Antonio-Zambales Hub,Castillejos Hub,LUZ,NOL,FAR NOL,,13,2,2,2,3,7,2,,13,,,,,,,,2,2,2,3,7,2
 1,Baliwag-San Roque HubSOC 6,Baliwag-San Roque Hub,SOC 6,GMA,NOL,GMA NOL,,37,5,5,5,9,19,7,,37,2,2,2,2,3,2,,7,7,7,11,22,9
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Market-Santa Rosa HubSOC 11,Market-Santa Rosa Hub,SOC 11,GMA,SOL,GMA SOL,,17,2,2,2,4,9,3,,17,2,2,2,2,3,2,,4,4,4,6,12,5
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
