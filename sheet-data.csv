@@ -6790,9 +6790,9 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Mauban HubSOC 11,Mauban Hub,SOC 11,GMA,SOL,GMA SOL,,97,12,12,14,24,49,18,,97,2,2,2,2,3,2,,14,14,16,26,52,20
 1,SOC 11Calatagan Hub,SOC 11,Calatagan Hub,LUZ,SOL,FAR SOL,,104,13,13,15,26,52,19,,104,2,2,2,2,3,2,,15,15,17,28,55,21
 1,Calatagan HubMFM Laguna,Calatagan Hub,MFM Laguna,GMA,SOL,GMA SOL,,105,13,13,15,26,53,19,,105,,,,,,,,13,13,15,26,53,19
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 11Mambugan Hub,SOC 11,Mambugan Hub,GMA,NCR,MM/GMA,,60,8,8,9,15,30,11,,60,2,2,2,2,3,2,,10,10,11,17,33,13
+1,Mambugan HubSOC 11,Mambugan Hub,SOC 11,GMA,SOL,GMA SOL,,60,8,8,9,15,30,11,,60,2,2,2,2,3,2,,10,10,11,17,33,13
+1,Calatagan HubSOC 5,Calatagan Hub,SOC 5,GMA,SOL,GMA SOL,,103,13,13,15,26,52,19,,103,2,2,2,2,3,2,,15,15,17,28,55,21
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
