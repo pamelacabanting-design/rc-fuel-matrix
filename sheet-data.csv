@@ -6807,8 +6807,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,OP Bauan Batangas HubPallocan Hub,OP Bauan Batangas Hub,Pallocan Hub,LUZ,SOL,FAR SOL,,26,3,3,4,7,13,5,,26,,,,,,,,3,3,4,7,13,5
 1,OP Norzagaray Bulacan HubSOC 6,OP Norzagaray Bulacan Hub,SOC 6,GMA,NOL,GMA NOL,,25,3,3,4,6,13,5,,25,2,2,2,2,3,2,,5,5,6,8,16,7
 1,Ibabao-Bana HubSOC 9,Ibabao-Bana Hub,SOC 9,GMA,NOL,GMA NOL,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Malasiqui HubVillasis Hub,Malasiqui Hub,Villasis Hub,LUZ,NOL,FAR NOL,,13,2,2,2,3,7,2,,13,,,,,,,,2,2,2,3,7,2
+1,Villasis HubSOC 6,Villasis Hub,SOC 6,GMA,NOL,GMA NOL,,166,21,21,24,42,83,30,,166,2,2,2,2,3,2,,23,23,26,44,86,32
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
