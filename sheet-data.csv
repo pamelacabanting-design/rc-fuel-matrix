@@ -6809,8 +6809,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Ibabao-Bana HubSOC 9,Ibabao-Bana Hub,SOC 9,GMA,NOL,GMA NOL,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
 1,Malasiqui HubVillasis Hub,Malasiqui Hub,Villasis Hub,LUZ,NOL,FAR NOL,,13,2,2,2,3,7,2,,13,,,,,,,,2,2,2,3,7,2
 1,Villasis HubSOC 6,Villasis Hub,SOC 6,GMA,NOL,GMA NOL,,166,21,21,24,42,83,30,,166,2,2,2,2,3,2,,23,23,26,44,86,32
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Pasig HubBocaue Hub,Pasig Hub,Bocaue Hub,GMA,NOL,GMA NOL,,41,5,5,6,10,21,7,,41,,,,,,,,5,5,6,10,21,7
+1,SOC 5Paradahan-Tanza Hub,SOC 5,Paradahan-Tanza Hub,GMA,SOL,GMA SOL,,53,7,7,8,13,27,10,,53,2,2,2,2,3,2,,9,9,10,15,30,12
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
