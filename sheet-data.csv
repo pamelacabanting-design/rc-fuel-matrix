@@ -6798,11 +6798,11 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 6San Roque-Tarlac Hub,SOC 6,San Roque-Tarlac Hub,LUZ,NOL,FAR NOL,,106,13,13,15,27,53,19,,106,2,2,2,2,3,2,,15,15,17,29,56,21
 1,San Roque-Tarlac HubSOC 6 Parking,San Roque-Tarlac Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,106,13,13,15,27,53,19,,106,2,2,2,2,3,2,,15,15,17,29,56,21
 1,Upper GMA HubSOC 5,Upper GMA Hub,SOC 5,GMA,SOL,GMA SOL,,23,3,3,3,6,12,4,,23,2,2,2,2,3,2,,5,5,5,8,15,6
-1,Ibabao-Bana HubCabanatuan Hub,Ibabao-Bana Hub,Cabanatuan Hub,LUZ,NOL,FAR NOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-1,Pasong Tamo HubSOC 6,Pasong Tamo Hub,SOC 6,GMA,NOL,GMA NOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
-1,Calumpang HubSariaya Hub,Calumpang Hub,Sariaya Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Ibabao-Bana HubCabanatuan Hub,Ibabao-Bana Hub,Cabanatuan Hub,LUZ,NOL,FAR NOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
+1,Pasong Tamo HubSOC 6,Pasong Tamo Hub,SOC 6,GMA,NOL,GMA NOL,,20,3,3,3,5,10,4,,20,2,2,2,2,3,2,,5,5,5,7,13,6
+1,Calumpang HubSariaya Hub,Calumpang Hub,Sariaya Hub,LUZ,SOL,FAR SOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
+1,SOC 9 ParkingIbabao-Bana Hub,SOC 9 Parking,Ibabao-Bana Hub,LUZ,NOL,FAR NOL,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
+1,Ibabao-Bana HubMFM Pulilan,Ibabao-Bana Hub,MFM Pulilan,GMA,NOL,GMA NOL,,78,10,10,11,20,39,14,,78,,,,,,,,10,10,11,20,39,14
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
