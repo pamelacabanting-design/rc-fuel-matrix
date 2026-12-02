@@ -6816,7 +6816,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Irisan Extension HubSOC 6 Parking,Irisan Extension Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,234,29,29,33,59,117,43,,234,2,2,2,2,3,2,,31,31,35,61,120,45
 1,IM-WarehousePandi-Batia Hub,IM-Warehouse,Pandi-Batia Hub,GMA,NOL,GMA NOL,,80,10,10,11,20,40,15,,80,,,,,,,,10,10,11,20,40,15
 1,Pandi-Batia HubSOC 5 Parking,Pandi-Batia Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,81,10,10,12,20,41,15,,81,2,2,2,2,3,2,,12,12,14,22,44,17
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Cabuyao HubMamatid-Cabuyao Hub,Cabuyao Hub,Mamatid-Cabuyao Hub,GMA,SOL,GMA SOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
