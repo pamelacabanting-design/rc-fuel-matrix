@@ -3981,7 +3981,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Bolinao HubAlaminos Hub,Bolinao Hub,Alaminos Hub,LUZ,NOL,FAR NOL,,37,5,5,5,9,19,7,,37,,,,,,,,5,5,5,9,19,7
 1,Bongabon HubPalayan NE Hub,Bongabon Hub,Palayan NE Hub,LUZ,NOL,FAR NOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
 1,Naguilian HubSOC 4,Naguilian Hub,SOC 4,GMA,NOL,GMA NOL,,235,29,29,34,59,118,43,,235,2,2,2,2,3,2,,31,31,36,61,121,45
-1,Dagupan-Pantal HubSanta Barbara Hub,Dagupan-Pantal Hub,Santa Barbara Hub,LUZ,NOL,FAR NOL,,11,1,1,2,3,6,2,,11,,,,,,,,1,1,2,3,6,2
+1,Dagupan-Pantal HubSanta Barbara Hub,Dagupan-Pantal Hub,Santa Barbara Hub,LUZ,NOL,FAR NOL,,12,2,2,2,3,6,2,,12,,,,,,,,2,2,2,3,6,2
 1,Rosario HubBinalonan Hub,Rosario Hub,Binalonan Hub,LUZ,NOL,FAR NOL,,17,2,2,2,4,9,3,,17,,,,,,,,2,2,2,4,9,3
 1,Camiling HubPaniqui Hub,Camiling Hub,Paniqui Hub,LUZ,NOL,FAR NOL,,22,3,3,3,6,11,4,,22,,,,,,,,3,3,3,6,11,4
 1,Aliaga HubCabanatuan Hub,Aliaga Hub,Cabanatuan Hub,LUZ,NOL,FAR NOL,,20,3,3,3,5,10,4,,20,,,,,,,,3,3,3,5,10,4
@@ -5032,7 +5032,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Urdaneta HubRosario Hub,Urdaneta Hub,Rosario Hub,LUZ,NOL,FAR NOL,,27,3,3,4,7,14,5,,27,,,,,,,,3,3,4,7,14,5
 1,San Isidro NE HubGapan Hub,San Isidro NE Hub,Gapan Hub,LUZ,NOL,FAR NOL,,9,1,1,1,2,5,2,,9,,,,,,,,1,1,1,2,5,2
 1,Sual HubSOC 4,Sual Hub,SOC 4,GMA,NOL,GMA NOL,,184,23,23,26,46,92,33,,184,2,2,2,2,3,2,,25,25,28,48,95,35
-1,Santa Barbara HubDagupan-Pantal Hub,Santa Barbara Hub,Dagupan-Pantal Hub,LUZ,NOL,FAR NOL,,11,1,1,2,3,6,2,,11,,,,,,,,1,1,2,3,6,2
+1,Santa Barbara HubDagupan-Pantal Hub,Santa Barbara Hub,Dagupan-Pantal Hub,LUZ,NOL,FAR NOL,,12,2,2,2,3,6,2,,12,,,,,,,,2,2,2,3,6,2
 1,Pangasinan-San Carlos HubLingayen Hub,Pangasinan-San Carlos Hub,Lingayen Hub,LUZ,NOL,FAR NOL,,18,2,2,3,5,9,3,,18,,,,,,,,2,2,3,5,9,3
 1,SOC 8 ParkingSOC 4,SOC 8 Parking,SOC 4,GMA,NOL,GMA NOL,,84,11,11,12,21,42,15,,84,2,2,2,2,3,2,,13,13,14,23,45,17
 1,Guimba HubQuezon NE Hub,Guimba Hub,Quezon NE Hub,LUZ,NOL,FAR NOL,,16,2,2,2,4,8,3,,16,,,,,,,,2,2,2,4,8,3
@@ -5520,7 +5520,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Cabanatuan-Lourdes HubMFM Pulilan,Cabanatuan-Lourdes Hub,MFM Pulilan,GMA,NOL,GMA NOL,,119,15,15,17,30,60,22,,119,,,,,,,,15,15,17,30,60,22
 1,SOC 9SOC 5,SOC 9,SOC 5,GMA,SOL,GMA SOL,,94,12,12,13,24,47,17,,94,2,2,2,2,3,2,,14,14,15,26,50,19
 1,Pangasinan-San Carlos HubMFM Pulilan,Pangasinan-San Carlos Hub,MFM Pulilan,GMA,NOL,GMA NOL,,163,20,20,23,41,82,30,,163,,,,,,,,20,20,23,41,82,30
-1,Santa Barbara HubMFM Pulilan,Santa Barbara Hub,MFM Pulilan,GMA,NOL,GMA NOL,,162,20,20,23,41,81,29,,162,,,,,,,,20,20,23,41,81,29
+1,Santa Barbara HubMFM Pulilan,Santa Barbara Hub,MFM Pulilan,GMA,NOL,GMA NOL,,163,20,20,23,41,82,30,,163,,,,,,,,20,20,23,41,82,30
 1,Rosario HubMFM Pulilan,Rosario Hub,MFM Pulilan,GMA,NOL,GMA NOL,,162,20,20,23,41,81,29,,162,,,,,,,,20,20,23,41,81,29
 1,Alcala HubMFM Pulilan,Alcala Hub,MFM Pulilan,GMA,NOL,GMA NOL,,136,17,17,19,34,68,25,,136,,,,,,,,17,17,19,34,68,25
 1,OP Nasugbu Batangas HubMFM Laguna,OP Nasugbu Batangas Hub,MFM Laguna,GMA,SOL,GMA SOL,,67,8,8,10,17,34,12,,67,,,,,,,,8,8,10,17,34,12
