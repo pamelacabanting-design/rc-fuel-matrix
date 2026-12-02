@@ -6811,11 +6811,11 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Villasis HubSOC 6,Villasis Hub,SOC 6,GMA,NOL,GMA NOL,,166,21,21,24,42,83,30,,166,2,2,2,2,3,2,,23,23,26,44,86,32
 1,Pasig HubBocaue Hub,Pasig Hub,Bocaue Hub,GMA,NOL,GMA NOL,,41,5,5,6,10,21,7,,41,,,,,,,,5,5,6,10,21,7
 1,SOC 5Paradahan-Tanza Hub,SOC 5,Paradahan-Tanza Hub,GMA,SOL,GMA SOL,,53,7,7,8,13,27,10,,53,2,2,2,2,3,2,,9,9,10,15,30,12
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 5Zone-Dasma Hub,SOC 5,Zone-Dasma Hub,GMA,SOL,GMA SOL,,35,4,4,5,9,18,6,,35,2,2,2,2,3,2,,6,6,7,11,21,8
+1,SOC 6Irisan Extension Hub,SOC 6,Irisan Extension Hub,LUZ,NOL,FAR NOL,,234,29,29,33,59,117,43,,234,2,2,2,2,3,2,,31,31,35,61,120,45
+1,Irisan Extension HubSOC 6 Parking,Irisan Extension Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,234,29,29,33,59,117,43,,234,2,2,2,2,3,2,,31,31,35,61,120,45
+1,IM-WarehousePandi-Batia Hub,IM-Warehouse,Pandi-Batia Hub,GMA,NOL,GMA NOL,,80,10,10,11,20,40,15,,80,,,,,,,,10,10,11,20,40,15
+1,Pandi-Batia HubSOC 5 Parking,Pandi-Batia Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,81,10,10,12,20,41,15,,81,2,2,2,2,3,2,,12,12,14,22,44,17
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
