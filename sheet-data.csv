@@ -6822,8 +6822,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Tarlac HubSan Roque-Tarlac Hub,Tarlac Hub,San Roque-Tarlac Hub,LUZ,NOL,FAR NOL,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
 1,San Roque-Tarlac HubSOC 6,San Roque-Tarlac Hub,SOC 6,GMA,NOL,GMA NOL,,106,13,13,15,27,53,19,,106,2,2,2,2,3,2,,15,15,17,29,56,21
 1,San Fernando HubSan Ildefonso Hub,San Fernando Hub,San Ildefonso Hub,GMA,NOL,GMA NOL,,64,8,8,9,16,32,12,,64,,,,,,,,8,8,9,16,32,12
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Calamba HubCache WH 1,Calamba Hub,Cache WH 1,GMA,SOL,GMA SOL,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
+1,IM-WarehouseZone-Dasma Hub,IM-Warehouse,Zone-Dasma Hub,GMA,SOL,GMA SOL,,34,4,4,5,9,17,6,,34,,,,,,,,4,4,5,9,17,6
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
