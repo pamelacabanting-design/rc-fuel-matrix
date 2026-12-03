@@ -6826,6 +6826,18 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,IM-WarehouseZone-Dasma Hub,IM-Warehouse,Zone-Dasma Hub,GMA,SOL,GMA SOL,,34,4,4,5,9,17,6,,34,,,,,,,,4,4,5,9,17,6
 1,Urdaneta HubDagupan-Pantal Hub,Urdaneta Hub,Dagupan-Pantal Hub,LUZ,NOL,FAR NOL,,29,4,4,4,7,15,5,,29,,,,,,,,4,4,4,7,15,5
 1,Calamba HubMamatid-Cabuyao Hub,Calamba Hub,Mamatid-Cabuyao Hub,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
+1,Dasa Dark StoreSOC 8 Parking,Dasa Dark Store,SOC 8 Parking,GMA,SOL,GMA SOL,,31,4,4,4,8,16,6,,31,2,2,2,2,3,2,,6,6,6,10,19,8
+1,IM-WarehouseDasa Dark Store,IM-Warehouse,Dasa Dark Store,MM,NCR,MM,,33,4,4,5,8,17,6,,33,,,,,,,,4,4,5,8,17,6
+1,SOC 6Dona Felicidad Hub,SOC 6,Dona Felicidad Hub,MM,NCR,MM,,23,3,3,3,6,12,4,,23,2,2,2,2,3,2,,5,5,5,8,15,6
+1,Pandi HubPandi-Batia Hub,Pandi Hub,Pandi-Batia Hub,GMA,NOL,GMA NOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
+1,Pandi-Batia HubSOC 6 Parking,Pandi-Batia Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,17,2,2,2,4,9,3,,17,2,2,2,2,3,2,,4,4,4,6,12,5
+1,SOC 11Mamatid-Cabuyao Hub,SOC 11,Mamatid-Cabuyao Hub,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,2,2,2,2,3,2,,3,3,3,3,5,3
+1,Mambog HubDaang Hari Hub,Mambog Hub,Daang Hari Hub,GMA,SOL,GMA SOL,,5,1,1,1,1,3,1,,5,,,,,,,,1,1,1,1,3,1
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
