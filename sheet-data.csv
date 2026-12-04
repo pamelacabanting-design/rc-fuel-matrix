@@ -6836,8 +6836,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Lingayen HubBinmaley Hub,Lingayen Hub,Binmaley Hub,LUZ,NOL,FAR NOL,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
 1,Binmaley HubSOC 9,Binmaley Hub,SOC 9,GMA,NOL,GMA NOL,,197,25,25,28,49,99,36,,197,2,2,2,2,3,2,,27,27,30,51,102,38
 1,IM-WarehouseCamanava Dark Store,IM-Warehouse,Camanava Dark Store,MM,NCR,MM,,62,8,8,9,16,31,11,,62,,,,,,,,8,8,9,16,31,11
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,IM-WarehouseMFM Punturin,IM-Warehouse,MFM Punturin,MM,NCR,MM,,70,9,9,10,18,35,13,,70,,,,,,,,9,9,10,18,35,13
+1,MFM PunturinSOC 5 Parking,MFM Punturin,SOC 5 Parking,GMA,SOL,GMA SOL,,70,9,9,10,18,35,13,,70,2,2,2,2,3,2,,11,11,12,20,38,15
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
