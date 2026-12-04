@@ -6842,6 +6842,11 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Taytay HubHighway 2000 Hub,Taytay Hub,Highway 2000 Hub,GMA,SOL,GMA SOL,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
 1,Rosario HubRosario-La Union Hub,Rosario Hub,Rosario-La Union Hub,LUZ,NOL,FAR NOL,,12,2,2,2,3,6,2,,12,,,,,,,,2,2,2,3,6,2
 1,Rosario-La Union HubTubao Hub,Rosario-La Union Hub,Tubao Hub,LUZ,NOL,FAR NOL,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
+1,SOC 6Novaliches Hub,SOC 6,Novaliches Hub,MM,NCR,MM,,10,1,1,1,3,5,2,,10,2,2,2,2,3,2,,3,3,3,5,8,4
+1,Binmaley HubSOC 9 Parking,Binmaley Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,197,25,25,28,49,99,36,,197,2,2,2,2,3,2,,27,27,30,51,102,38
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
