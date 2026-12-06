@@ -6865,7 +6865,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 5Daang Hari Hub,SOC 5,Daang Hari Hub,GMA,SOL,GMA SOL,,31,4,4,4,8,16,6,,31,2,2,2,2,3,2,,6,6,6,10,19,8
 1,Daang Hari HubSOC 5,Daang Hari Hub,SOC 5,GMA,SOL,GMA SOL,,31,4,4,4,8,16,6,,31,2,2,2,2,3,2,,6,6,6,10,19,8
 1,SOC 11OP Santa Rosa Laguna Hub,SOC 11,OP Santa Rosa Laguna Hub,GMA,SOL,GMA SOL,,14,2,2,2,4,7,3,,14,2,2,2,2,3,2,,4,4,4,6,10,5
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Pandi-Batia HubSOC 6,Pandi-Batia Hub,SOC 6,GMA,NOL,GMA NOL,,16,2,2,2,4,8,3,,16,2,2,2,2,3,2,,4,4,4,6,11,5
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
