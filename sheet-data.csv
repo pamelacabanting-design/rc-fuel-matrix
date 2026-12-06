@@ -6858,7 +6858,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SJDM-Gaya Gaya Dark StoreSOC 6 Parking,SJDM-Gaya Gaya Dark Store,SOC 6 Parking,GMA,NOL,GMA NOL,,13,2,2,2,3,7,2,,13,2,2,2,2,3,2,,4,4,4,5,10,4
 1,MFM UgongSOC 8 Parking,MFM Ugong,SOC 8 Parking,GMA,SOL,GMA SOL,,66,8,8,9,17,33,12,,66,2,2,2,2,3,2,,10,10,11,19,36,14
 1,SJDM-Gaya Gaya HubSJDM-Gaya Gaya Dark Store,SJDM-Gaya Gaya Hub,SJDM-Gaya Gaya Dark Store,GMA,NOL,GMA NOL,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,OP University Belt Manila HubSOC 11,OP University Belt Manila Hub,SOC 11,GMA,SOL,GMA SOL,,57,7,7,8,14,29,10,,57,2,2,2,2,3,2,,9,9,10,16,32,12
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
