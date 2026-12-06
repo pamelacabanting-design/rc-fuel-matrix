@@ -6859,7 +6859,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,MFM UgongSOC 8 Parking,MFM Ugong,SOC 8 Parking,GMA,SOL,GMA SOL,,66,8,8,9,17,33,12,,66,2,2,2,2,3,2,,10,10,11,19,36,14
 1,SJDM-Gaya Gaya HubSJDM-Gaya Gaya Dark Store,SJDM-Gaya Gaya Hub,SJDM-Gaya Gaya Dark Store,GMA,NOL,GMA NOL,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
 1,OP University Belt Manila HubSOC 11,OP University Belt Manila Hub,SOC 11,GMA,SOL,GMA SOL,,57,7,7,8,14,29,10,,57,2,2,2,2,3,2,,9,9,10,16,32,12
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Canlalay HubMarket-Santa Rosa Hub,Canlalay Hub,Market-Santa Rosa Hub,GMA,SOL,GMA SOL,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
