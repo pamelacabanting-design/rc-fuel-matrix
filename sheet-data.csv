@@ -6870,7 +6870,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Rosario HubLa Union Hub,Rosario Hub,La Union Hub,LUZ,NOL,FAR NOL,,63,8,8,9,16,32,11,,63,,,,,,,,8,8,9,16,32,11
 1,Sta Maria HubMFM Pulilan,Sta Maria Hub,MFM Pulilan,GMA,NOL,GMA NOL,,31,4,4,4,8,16,6,,31,,,,,,,,4,4,4,8,16,6
 1,Rosario-La Union HubSOC 9,Rosario-La Union Hub,SOC 9,GMA,NOL,GMA NOL,,189,24,24,27,47,95,34,,189,2,2,2,2,3,2,,26,26,29,49,98,36
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Silang HubMFM Tunasan,Silang Hub,MFM Tunasan,MM,NCR,MM,,25,3,3,4,6,13,5,,25,,,,,,,,3,3,4,6,13,5
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
