@@ -6868,8 +6868,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Pandi-Batia HubSOC 6,Pandi-Batia Hub,SOC 6,GMA,NOL,GMA NOL,,16,2,2,2,4,8,3,,16,2,2,2,2,3,2,,4,4,4,6,11,5
 1,MFM PasigMFM Marikina,MFM Pasig,MFM Marikina,MM,NCR,MM,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
 1,Rosario HubLa Union Hub,Rosario Hub,La Union Hub,LUZ,NOL,FAR NOL,,63,8,8,9,16,32,11,,63,,,,,,,,8,8,9,16,32,11
-1,Sta Maria HubMFM Pulilan,Sta Maria Hub,MFM Pulilan,GMA,NOL,GMA NOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Sta Maria HubMFM Pulilan,Sta Maria Hub,MFM Pulilan,GMA,NOL,GMA NOL,,31,4,4,4,8,16,6,,31,,,,,,,,4,4,4,8,16,6
+1,Rosario-La Union HubSOC 9,Rosario-La Union Hub,SOC 9,GMA,NOL,GMA NOL,,189,24,24,27,47,95,34,,189,2,2,2,2,3,2,,26,26,29,49,98,36
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
