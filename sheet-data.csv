@@ -6874,6 +6874,17 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 8 ParkingMFM Marikina,SOC 8 Parking,MFM Marikina,MM,NCR,MM,,53,7,7,8,13,27,10,,53,2,2,2,2,3,2,,9,9,10,15,30,12
 1,MFM MarikinaSOC 8,MFM Marikina,SOC 8,GMA,SOL,GMA SOL,,53,7,7,8,13,27,10,,53,2,2,2,2,3,2,,9,9,10,15,30,12
 1,SOC 8 ParkingMFM Cabuyao,SOC 8 Parking,MFM Cabuyao,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,2,2,2,2,3,2,,3,3,3,3,5,3
+1,SOC 8Padre Garcia Hub,SOC 8,Padre Garcia Hub,LUZ,SOL,FAR SOL,,49,6,6,7,12,25,9,,49,2,2,2,2,3,2,,8,8,9,14,28,11
+1,Carmona HubSOC 8 Parking,Carmona Hub,SOC 8 Parking,GMA,SOL,GMA SOL,,23,3,3,3,6,12,4,,23,2,2,2,2,3,2,,5,5,5,8,15,6
+1,Morong Rizal HubSOC 8 Parking,Morong Rizal Hub,SOC 8 Parking,GMA,SOL,GMA SOL,,68,9,9,10,17,34,12,,68,2,2,2,2,3,2,,11,11,12,19,37,14
+1,Calatagan HubSOC 8 Parking,Calatagan Hub,SOC 8 Parking,GMA,SOL,GMA SOL,,105,13,13,15,26,53,19,,105,2,2,2,2,3,2,,15,15,17,28,56,21
+1, Zone-Dasma HubSOC 8 Parking, Zone-Dasma Hub,SOC 8 Parking,GMA,SOL,GMA SOL,,#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.),#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.),#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.),#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.),#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.),#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.),#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.),,#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.),2,2,2,2,3,2,,#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.),#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.),#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.),#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.),#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.),#N/A (Did not find value ' Zone-Dasma HubSOC 8 Parking' in XLOOKUP evaluation.)
+1,OP Magallanes Cavite HubSOC 6 Parking,OP Magallanes Cavite Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,91,11,11,13,23,46,17,,91,2,2,2,2,3,2,,13,13,15,25,49,19
+1,SOC 5 ParkingTejero Hub,SOC 5 Parking,Tejero Hub,GMA,SOL,GMA SOL,,46,6,6,7,12,23,8,,46,2,2,2,2,3,2,,8,8,9,14,26,10
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
