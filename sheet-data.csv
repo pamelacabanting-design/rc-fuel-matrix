@@ -1006,7 +1006,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 5 ParkingTiaong Hub,SOC 5 Parking,Tiaong Hub,LUZ,SOL,FAR SOL,,52,7,7,7,13,26,9,,52,2,2,2,2,3,2,,9,9,9,15,29,11
 1,Balayan HubMFM Laguna,Balayan Hub,MFM Laguna,GMA,SOL,GMA SOL,,89,11,11,13,22,45,16,,89,,,,,,,,11,11,13,22,45,16
 1,Taal HubMFM Laguna,Taal Hub,MFM Laguna,GMA,SOL,GMA SOL,,64,8,8,9,16,32,12,,64,,,,,,,,8,8,9,16,32,12
-1,Nasugbu HubMFM Laguna,Nasugbu Hub,MFM Laguna,GMA,SOL,GMA SOL,,72,9,9,10,18,36,13,,72,,,,,,,,9,9,10,18,36,13
+1,Nasugbu HubMFM Laguna,Nasugbu Hub,MFM Laguna,GMA,SOL,GMA SOL,,73,9,9,10,18,37,13,,73,,,,,,,,9,9,10,18,37,13
 1,Lemery HubMFM Laguna,Lemery Hub,MFM Laguna,GMA,SOL,GMA SOL,,67,8,8,10,17,34,12,,67,,,,,,,,8,8,10,17,34,12
 1,Bauan HubMFM Laguna,Bauan Hub,MFM Laguna,GMA,SOL,GMA SOL,,64,8,8,9,16,32,12,,64,,,,,,,,8,8,9,16,32,12
 1,SOC 11SOC 5 Parking,SOC 11,SOC 5 Parking,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,2,2,2,2,3,2,,3,3,3,3,5,3
@@ -6888,7 +6888,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 9 ParkingRosario-La Union Hub,SOC 9 Parking,Rosario-La Union Hub,LUZ,NOL,FAR NOL,,189,24,24,27,47,95,34,,189,2,2,2,2,3,2,,26,26,29,49,98,36
 1,SOC 9Dinalupihan Hub,SOC 9,Dinalupihan Hub,LUZ,NOL,FAR NOL,,75,9,9,11,19,38,14,,75,2,2,2,2,3,2,,11,11,13,21,41,16
 1,Dinalupihan HubSOC 9 Parking,Dinalupihan Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,74,9,9,11,19,37,13,,74,2,2,2,2,3,2,,11,11,13,21,40,15
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Alcala HubVillasis Hub,Alcala Hub,Villasis Hub,LUZ,NOL,FAR NOL,,14,2,2,2,4,7,3,,14,,,,,,,,2,2,2,4,7,3
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
