@@ -6883,9 +6883,9 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 5 ParkingTejero Hub,SOC 5 Parking,Tejero Hub,GMA,SOL,GMA SOL,,46,6,6,7,12,23,8,,46,2,2,2,2,3,2,,8,8,9,14,26,10
 1,Loma De Gato HubLoma De Gato Dark Store,Loma De Gato Hub,Loma De Gato Dark Store,GMA,NOL,GMA NOL,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
 1,SOC 6 ParkingAbra-Bucay Hub,SOC 6 Parking,Abra-Bucay Hub,LUZ,NOL,FAR NOL,,400,50,50,57,100,200,73,,400,2,2,2,2,3,2,,52,52,59,102,203,75
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 6Dinalupihan Hub,SOC 6,Dinalupihan Hub,LUZ,NOL,FAR NOL,,86,11,11,12,22,43,16,,86,2,2,2,2,3,2,,13,13,14,24,46,18
+1,Dinalupihan HubSOC 6 Parking,Dinalupihan Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,86,11,11,12,22,43,16,,86,2,2,2,2,3,2,,13,13,14,24,46,18
+1,SOC 9 ParkingRosario-La Union Hub,SOC 9 Parking,Rosario-La Union Hub,LUZ,NOL,FAR NOL,,189,24,24,27,47,95,34,,189,2,2,2,2,3,2,,26,26,29,49,98,36
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
