@@ -6892,6 +6892,15 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 6 ParkingPandi-Batia Hub,SOC 6 Parking,Pandi-Batia Hub,GMA,NOL,GMA NOL,,17,2,2,2,4,9,3,,17,2,2,2,2,3,2,,4,4,4,6,12,5
 1,Sta Maria HubMFM North Caloocan,Sta Maria Hub,MFM North Caloocan,MM,NCR,MM,,24,3,3,3,6,12,4,,24,,,,,,,,3,3,3,6,12,4
 1,Novaliches HubSOC 6,Novaliches Hub,SOC 6,GMA,NOL,GMA NOL,,10,1,1,1,3,5,2,,10,2,2,2,2,3,2,,3,3,3,5,8,4
+1,IM-WarehouseNovaliches Hub,IM-Warehouse,Novaliches Hub,MM,NCR,MM,,70,9,9,10,18,35,13,,70,,,,,,,,9,9,10,18,35,13
+1,Novaliches HubSOC 8 Parking,Novaliches Hub,SOC 8 Parking,GMA,SOL,GMA SOL,,67,8,8,10,17,34,12,,67,2,2,2,2,3,2,,10,10,12,19,37,14
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
