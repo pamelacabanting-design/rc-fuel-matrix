@@ -6886,8 +6886,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 6Dinalupihan Hub,SOC 6,Dinalupihan Hub,LUZ,NOL,FAR NOL,,86,11,11,12,22,43,16,,86,2,2,2,2,3,2,,13,13,14,24,46,18
 1,Dinalupihan HubSOC 6 Parking,Dinalupihan Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,86,11,11,12,22,43,16,,86,2,2,2,2,3,2,,13,13,14,24,46,18
 1,SOC 9 ParkingRosario-La Union Hub,SOC 9 Parking,Rosario-La Union Hub,LUZ,NOL,FAR NOL,,189,24,24,27,47,95,34,,189,2,2,2,2,3,2,,26,26,29,49,98,36
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 9Dinalupihan Hub,SOC 9,Dinalupihan Hub,LUZ,NOL,FAR NOL,,75,9,9,11,19,38,14,,75,2,2,2,2,3,2,,11,11,13,21,41,16
+1,Dinalupihan HubSOC 9 Parking,Dinalupihan Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,74,9,9,11,19,37,13,,74,2,2,2,2,3,2,,11,11,13,21,40,15
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
