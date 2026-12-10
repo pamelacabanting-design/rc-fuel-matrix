@@ -6905,7 +6905,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 9Rosario-La Union Hub,SOC 9,Rosario-La Union Hub,LUZ,NOL,FAR NOL,,189,24,24,27,47,95,34,,189,2,2,2,2,3,2,,26,26,29,49,98,36
 1,SOC 9 ParkingBocaue Parking,SOC 9 Parking,Bocaue Parking,GMA,NOL,GMA NOL,,19,2,2,3,5,10,3,,19,2,2,2,2,3,2,,4,4,5,7,13,5
 1,Bocaue ParkingSOC 9 Parking,Bocaue Parking,SOC 9 Parking,GMA,NOL,GMA NOL,,19,2,2,3,5,10,3,,19,2,2,2,2,3,2,,4,4,5,7,13,5
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Binan HubSOC 6 Parking,Binan Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,62,8,8,9,16,31,11,,62,2,2,2,2,3,2,,10,10,11,18,34,13
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
