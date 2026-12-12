@@ -6945,7 +6945,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 5 ParkingSPX WH PHLAG12,SOC 5 Parking,SPX WH PHLAG12,GMA,SOL,GMA SOL,,23,3,3,3,6,12,4,,23,2,2,2,2,3,2,,5,5,5,8,15,6
 1,SPX WH PHLAG12MFM Laguna,SPX WH PHLAG12,MFM Laguna,GMA,SOL,GMA SOL,,19,2,2,3,5,10,3,,19,,,,,,,,2,2,3,5,10,3
 1,SOC 6PHL,SOC 6,PHL,GMA,SOL,GMA SOL,,79,10,10,11,20,40,14,,79,2,2,2,2,3,2,,12,12,13,22,43,16
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 6Marilao-Abangan Hub,SOC 6,Marilao-Abangan Hub,GMA,NOL,GMA NOL,,8,1,1,1,2,4,1,,8,2,2,2,2,3,2,,3,3,3,4,7,3
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
