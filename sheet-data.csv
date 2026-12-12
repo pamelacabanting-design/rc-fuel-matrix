@@ -6929,9 +6929,9 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 9 ParkingPampanga Hub,SOC 9 Parking,Pampanga Hub,LUZ,NOL,FAR NOL,,59,7,7,8,15,30,11,,59,2,2,2,2,3,2,,9,9,10,17,33,13
 1,Pampanga HubSOC 9 Parking,Pampanga Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,59,7,7,8,15,30,11,,59,2,2,2,2,3,2,,9,9,10,17,33,13
 1,PHLAG8MFM Cabuyao,PHLAG8,MFM Cabuyao,GMA,SOL,GMA SOL,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Matatalaib-Tarlac HubSan Roque-Tarlac Hub,Matatalaib-Tarlac Hub,San Roque-Tarlac Hub,LUZ,NOL,FAR NOL,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,San Roque-Tarlac HubTarlac Hub,San Roque-Tarlac Hub,Tarlac Hub,LUZ,NOL,FAR NOL,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
+1,SOC 9 ParkingBayambang Hub,SOC 9 Parking,Bayambang Hub,LUZ,NOL,FAR NOL,,169,21,21,24,42,85,31,,169,2,2,2,2,3,2,,23,23,26,44,88,33
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
